@@ -1,20 +1,20 @@
 {
-  "name": "zsx_pack",
-  "package": "zsx_pack",
-  "version": "1.0.0",
-  "title": "مكتبة zsx_pack — مكتبة logger للغة APL للغة APL",
-  "description": "مكتبة logger للغة APL. كلمات عربية للغة APL تلف حزمة logger.",
-  "entry": "zsx_pack_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zsx_pack"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zsx_pack"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zsx_pack"
+ "name": "zsx_pack",
+ "package": "zsx_pack",
+ "version": "1.0.0",
+ "title": "مكتبة zsx_pack للغة APL",
+ "description": "مكتبة logger للغة APL. كلمات عربية للغة APL تلف حزمة logger.",
+ "entry": "zsx_pack_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zsx_pack"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zsx_pack"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zsx_pack"
 }
